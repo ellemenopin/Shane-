@@ -4,10 +4,10 @@
      Replace everything inside [ ] with your own info.
      ============================================================ -->
 
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Shane Eirelle Lugue 👋
 
 <!-- One-liner about who you are. Keep it short and genuine. -->
-I'm a [year]-year CS student at [University], passionate about
+I'm a First-year CS student at Angeles University Foundation, passionate about
 [your interest, e.g. web development / AI / mobile apps].
 
 ---
